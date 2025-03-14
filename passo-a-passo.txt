@@ -1,0 +1,21 @@
+PASSOS PARA AUTOMAÇÃO DE TESTES DE API E INTERFACE COM CYPRESS
+
+- Node.js instalada.[ cmd digita node --version para verificar se tem instalado ]
+
+- criar a pasta do projeto e abrir no vscode
+- criar projeto [ npm init -y ] comando que inicia o projeto
+- instalar cypress [ npm install cypress ]
+- iniciar cypress para configurar [ npx cypress open ]
+    - criar arquivos de teste
+        - criar a pasta e2e em cypress
+            - site para teste (https://automationpratice.com.br/)
+        - criar arquivo da funcionalidade a ser testada: login.cy.js
+            - estrutura correta:
+            Primeiro: A funcionalidade
+            Segundo: Os cenários
+                TODO O TESTE DEVE TER:
+                - Uma entrada de dados
+                - Uma AUTOMAÇÃO
+                - Uma validação
+
+    - criar cenários
