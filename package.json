@@ -1,5 +1,5 @@
 {
-  "name": "bootcamp-qa-automation-web",
+  "name": "qa-automation-cypress-web",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "bootcamp-qa-automation-web": "file:",
-    "cypress": "^14.2.0"
+    "cypress": "^14.2.0",
+    "qa-automation-cypress-web": "file:"
   }
 }
